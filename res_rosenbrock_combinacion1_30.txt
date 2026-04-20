@@ -1,0 +1,6 @@
+Resultados de las ejecuciones del GA
+Funcion objetivo: rosenbrock
+Numero de dimensiones: 30
+Metodo de seleccion: torneo
+Metodo de cruza: un_punto
+
